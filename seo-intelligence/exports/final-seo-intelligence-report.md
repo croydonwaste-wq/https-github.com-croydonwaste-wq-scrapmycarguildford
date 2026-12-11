@@ -8,8 +8,8 @@ The raw data is in `seo-intelligence/data/`, and every CSV in this folder is gen
 
 | Status | Meaning | Items |
 |---|---|---|
-| **Production** | Live on the website now | Nothing was changed in production in this round |
-| **Implemented in draft** | Code changed in Lovable draft `drft_01m9jdw0qgea5sy0wqrcxsyvsb`, not published | 8 changes, listed in section 9 |
+| **Production** | Live on the website now | The 8 changes in section 9, published on 11 Dec 2026 (Lovable commit a6bcd87). A recrawl confirmed 297/297 pages return 200 and that 292 pages changed as intended. See `manual-indexing-plan.md`. |
+| **Implemented** | Lovable draft `drft_01m9jdw0qgea5sy0wqrcxsyvsb`, accepted and published on 11 Dec 2026 | 8 changes, listed in section 9 |
 | **Tested** | Checked by automated tests or a real run | vitest 636/636 after the revert. tsgo (0 errors) and the vite build passed before the revert but were not rerun afterwards. Monitor runs on 11 Dec. |
 | **Preview** | Visible in the Lovable preview | The preview needs a Lovable login (HTTP 401), so it was not visually checked. The code was verified from the diff instead. |
 | **Awaiting approval** | Needs the owner | See `owner-approval-register.csv` (13 items) |
@@ -132,7 +132,7 @@ The supporting files are `conversion-opportunities.csv`, `lead-quality-register.
 - **2026 rules:** no new UK scrapping rule was found for 2026. EU Regulation 2026/1738 applies in the EU only.
 - **Cash:** the site makes no statement about cash, following the owner's rule.
 
-## 9. Completed implementation (Lovable draft, unpublished)
+## 9. Completed implementation (published 11 Dec 2026)
 
 | # | Change | File | Tested |
 |---|---|---|---|
@@ -181,7 +181,7 @@ The files are `monitoring/`, `.github/workflows/seo-monitor.yml`, `seo-automatio
 The full list is in `owner-approval-register.csv`.
 
 1. Fix the apex domain forwarding. **Critical.**
-2. Publish the Lovable draft, then request indexing for the URLs in `priority-indexing-urls.txt`.
+2. Request indexing, working through `manual-indexing-plan.md`. The draft is now published.
 3. Supply a GA4 measurement ID.
 4. Give GBP access.
 5. Merge the monitoring workflow to `main`.
@@ -207,7 +207,7 @@ There are 41 files, all in `seo-intelligence/exports/`:
 - `technical-seo-audit.csv`, `indexing-audit.csv`, `core-web-vitals-register.csv`, `internal-linking-opportunities.csv`, `backlink-opportunities.csv`
 - `conversion-opportunities.csv`, `lead-quality-register.csv`, `seasonal-opportunity-calendar.csv`, `content-refresh-register.csv`, `seo-metadata-register.csv`
 - `seo-opportunity-priority-matrix.csv`, `seo-automation-register.csv`, `seo-alert-configuration.csv`, `seo-implementation-backlog.csv`, `owner-approval-register.csv`, `seo-quality-assurance-report.csv`
-- `complete-indexable-urls.txt` (297 verified URLs), `newly-created-pages.txt` (none created), `priority-indexing-urls.txt` (18 URLs, valid once the draft is published)
+- `complete-indexable-urls.txt` (297 verified URLs), `newly-created-pages.txt` (none created), `priority-indexing-urls.txt` (18 URLs), plus `changed-urls-2026-12-11.csv` and `manual-indexing-plan.md`
 - `90-day-growth-roadmap.md` and this report
 
 **Data notes:**
