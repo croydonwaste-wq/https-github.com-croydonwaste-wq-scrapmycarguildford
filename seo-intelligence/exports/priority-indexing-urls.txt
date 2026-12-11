@@ -1,0 +1,21 @@
+# Materially improved pages in the Lovable draft. Valid ONLY after the draft is published.
+# Use GSC URL Inspection > Request indexing (about 10 a day). The other 40 jump-start pages and
+# description-only changes are picked up through the sitemap. Do not use the Indexing API.
+https://www.scrapmycarguildford.co.uk/areas/brentford
+https://www.scrapmycarguildford.co.uk/areas/chessington
+https://www.scrapmycarguildford.co.uk/areas/feltham
+https://www.scrapmycarguildford.co.uk/areas/hampton
+https://www.scrapmycarguildford.co.uk/areas/hounslow
+https://www.scrapmycarguildford.co.uk/areas/isleworth
+https://www.scrapmycarguildford.co.uk/areas/kingston
+https://www.scrapmycarguildford.co.uk/areas/new-malden
+https://www.scrapmycarguildford.co.uk/areas/richmond
+https://www.scrapmycarguildford.co.uk/areas/surbiton
+https://www.scrapmycarguildford.co.uk/areas/teddington
+https://www.scrapmycarguildford.co.uk/areas/twickenham
+https://www.scrapmycarguildford.co.uk/areas/worcester-park
+https://www.scrapmycarguildford.co.uk/faq
+https://www.scrapmycarguildford.co.uk/sell-non-runner-car
+https://www.scrapmycarguildford.co.uk/jump-start/egham
+https://www.scrapmycarguildford.co.uk/jump-start/guildford
+https://www.scrapmycarguildford.co.uk/jump-start/camberley

@@ -1,0 +1,6 @@
+{"source":"Lovable built-in analytics","range":"2026-10-16..2026-12-10","visitors":31,"pageviews":287,"pageviews_per_visit":9.26,"bounce_rate_pct":57,
+ "note":"Pageviews on 17-18 Oct (252) coincide with build/QA crawling and are not customer traffic.",
+ "top_pages":{"/":20,"/areas/staines":3,"/tow-truck":3,"/areas/worcester-park":2,"/contact":2,"/jump-start":2,"/mobile-mechanic-guildford":2,"/scrap-car-collection":2,"/scrap-car/citroen":2,"/scrap-van-collection":2},
+ "sources":{"Direct":27,"google.com":2,"biztools.corp.google.com":1},
+ "devices":{"desktop":17,"mobile":12,"unknown":1},
+ "countries":{"GB":14,"US":8,"IN":3,"DE":2,"unknown":1,"IT":1,"RU":1}}

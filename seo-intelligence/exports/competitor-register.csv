@@ -1,0 +1,11 @@
+competitor,type,monitored_url,segment,observations_2026-12-11,data_status
+Car.co.uk,national broker,https://www.car.co.uk/scrap-my-car/locations/south-east/surrey/guildford,scrap,3831 words; price table; Trustpilot 4.9 in title; FAQPage+Breadcrumb schema,fetched 200
+Scrap Car Comparison,national broker,https://www.scrapcarcomparison.co.uk/scrap/locations/surrey/guildford,scrap,2610 words; 'since 2009'; money-paid-out proof; Product+FAQ schema,fetched 200
+Scrap Local,national broker,https://scraplocal.co.uk/sell/scrap-car/collection-areas/guildford,scrap,1203 words; no schema,fetched 200
+Remove My Car,national broker,https://www.removemycar.co.uk/guildford.html,scrap,not assessed,403 to automated fetch
+Scrap Car Network,charity broker,https://www.scrapcarnetwork.org/scrap-car-areas/guildford,scrap,800 words; RecyclingCenter schema; charity angle,fetched 200
+WhoCanFixMyCar,recovery marketplace,https://www.whocanfixmycar.com/services/breakdown-and-recovery/guildford,recovery,compares 12 Guildford garages; £110 figure shown,fetched 200
+Satellite Recovery 24/7,local recovery operator (Sunbury),,recovery,seen in search results; page not snapshotted,search observation
+Pinewood,local operator,,recovery,seen in search results; page not snapshotted,search observation
+Call Assist,national breakdown,,recovery,seen in search results; page not snapshotted,search observation
+Checkatrade / Yell listings,directories,,recovery/scrap,directory listings rank for local recovery terms,search observation

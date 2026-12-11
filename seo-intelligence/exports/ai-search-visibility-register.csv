@@ -1,0 +1,6 @@
+item,status,date,evidence/note
+"robots.txt allows OAI-SearchBot, ChatGPT-User, GPTBot, Google-Extended, PerplexityBot, ClaudeBot, Claude-SearchBot",verified,2026-12-11,robots.txt fetched
+/llms.txt served from ALL_PATHS + GENERAL_FAQS,verified 200,2026-12-11,monitor checks daily once scheduled
+"Structured entity (AutomotiveBusiness, Service, FAQPage) on every page",verified,2026-12-11,own crawl parsed all JSON-LD
+"Mentions/recommendations in ChatGPT, Gemini, Perplexity, Copilot, Google AI Overviews",NOT measured,—,No API or tool available here; manual check procedure in final report. Not claimed.
+"Third-party corroboration (GBP, directories, reviews)",unverified,—,AI assistants lean on these; depends on owner actions.
