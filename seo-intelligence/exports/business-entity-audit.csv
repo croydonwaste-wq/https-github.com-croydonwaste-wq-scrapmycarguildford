@@ -1,0 +1,12 @@
+attribute,value,finding,status
+Business name,Scrap My Car Guildford,consistent across 297 pages,verified
+Phone,07340 749962 / tel:07340749962,on every page (tel links 6–7 per page),verified
+Landline 01483 363013,must never appear,not found in crawl,verified
+Email,help@scrapmycarguildford.co.uk (mailto on site),present,verified
+Opening hours,24/7 (openingHours schema),matches owner facts,verified
+Payment,Bank transfer (paymentAccepted),matches owner facts; no 'cash is illegal' wording,verified (draft reverted cash FAQ)
+foundingDate,2025,in schema,owner-supplied earlier
+Certificate of Destruction,site: 'always available'; memory: 'on request',wording differs,owner to confirm which is right
+Licences,'licensed' (no number shown),number not published,owner to supply waste carrier/licence number
+Apex domain,scrapmycarguildford.co.uk,GoDaddy parking page,CRITICAL — owner fix
+"External profiles (GBP, Yell, Checkatrade, Companies House)",—,not checked,owner to list

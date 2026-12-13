@@ -1,0 +1,14 @@
+decision,approval_category,status
+Publish the Lovable draft to production,material production deploy,pending
+Fix apex domain forwarding,external account change,pending — owner action
+Add GA4 (measurement ID),external account / tracking,pending
+Share GBP access/link,external account,pending
+Merge monitoring workflow to main,repository change,pending
+Store GSC service-account secret for automated pulls,credentials,optional
+"Confirm coverage of Banstead, Ewell, Oxted, Frimley, Normandy",unconfirmed areas,pending
+Confirm EV/hybrid acceptance,unconfirmed service,pending
+Confirm 'salvage'/'breakers'/'for parts' wording,unconfirmed service,pending
+Certificate of Destruction: 'always available' vs 'on request',business fact,pending
+Supply waste carrier / licence number,identity,pending
+Trial 'Scrap My Car {Town}' area-page titles,title format is an owner decision,optional experiment
+"Any paid directory/tool (Semrush API, Checkatrade)",paid service,not requested

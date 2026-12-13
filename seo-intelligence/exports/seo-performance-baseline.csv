@@ -1,0 +1,23 @@
+metric,period,value,source,date_range,status
+GSC clicks,last 28 days,0,Google Search Console API,2026-11-11..2026-12-08,measured
+GSC impressions,last 28 days,261,Google Search Console API,2026-11-11..2026-12-08,measured
+GSC average position,last 28 days,70.28,Google Search Console API,2026-11-11..2026-12-08,measured
+GSC clicks,last 3 months,1,Google Search Console API,2026-09-09..2026-12-08 (first impression 2026-10-16),measured
+GSC impressions,last 3 months,1169,Google Search Console API,2026-09-09..2026-12-08 (first impression 2026-10-16),measured
+GSC CTR,last 3 months,0.09%,Google Search Console API,2026-09-09..2026-12-08 (first impression 2026-10-16),measured
+GSC average position,last 3 months,60.95,Google Search Console API,2026-09-09..2026-12-08 (first impression 2026-10-16),measured
+GSC distinct queries,last 3 months,159,Google Search Console API,2026-09-09..2026-12-08 (first impression 2026-10-16),measured
+GSC pages with impressions,last 3 months,146,Google Search Console API,2026-09-09..2026-12-08 (first impression 2026-10-16),measured
+Sitemap URLs submitted,snapshot,297 (0 errors),GSC Sitemaps,last read 2026-11-30,measured
+URL Inspection sample,snapshot,10/10 Submitted and indexed; Google canonical = declared,GSC URL Inspection,2026-12-11,measured
+Semrush organic keywords (UK),snapshot,"1 ('scrap my car farnborough', position 91)",Semrush UK database,2026-12-11,third-party estimate
+Visitors,16 Oct–10 Dec,31,Lovable analytics,2026-10-16..2026-12-10,measured
+Pageviews,16 Oct–10 Dec,287 (252 on 17–18 Oct = build/QA crawling),Lovable analytics,2026-10-16..2026-12-10,measured
+Visits from google.com,16 Oct–10 Dec,2,Lovable analytics,2026-10-16..2026-12-10,measured
+Bounce rate,16 Oct–10 Dec,57%,Lovable analytics,2026-10-16..2026-12-10,measured
+Leads / calls / form submissions,—,not measured,no GA4/GTM or call tracking installed,—,gap
+Indexable URLs (sitemap) returning 200,snapshot,297/297,own crawl,2026-12-11,measured
+Lab LCP mobile (throttled),snapshot,1.0–2.0 s across 8 templates,own Playwright lab run,2026-12-11,lab only
+Lab CLS,snapshot,≤0.044,own Playwright lab run,2026-12-11,lab only
+Field Core Web Vitals (CrUX),—,no data (origin too new / low traffic),CrUX,2026-12-11,not available
+Apex domain scrapmycarguildford.co.uk,snapshot,"serves GoDaddy parking page, not a redirect",own HTTP check + DNS,2026-12-11,measured — critical

@@ -1,0 +1,13 @@
+check,status,reason,action
+Profile exists and is verified,unverified,No GBP access in this session,Owner to share GBP link or add manager access
+Business name matches 'Scrap My Car Guildford' exactly,unverified,No GBP access in this session,Check; no keyword stuffing in name
+Primary category,unverified,No GBP access in this session,Suggest 'Car recycling centre' or 'Towing service' — owner to choose what is accurate
+Secondary categories,unverified,No GBP access in this session,"Towing service, Car breakdown service if accurate"
+Service area (no street address shown if not public),unverified,No GBP access in this session,List confirmed towns only
+Phone 07340 749962,unverified,No GBP access in this session,Must match site; landline 01483 363013 must not appear
+Website link → https://www.scrapmycarguildford.co.uk,unverified,No GBP access in this session,Use www (apex is broken)
+Hours 24/7,unverified,No GBP access in this session,Matches site schema
+Services list,unverified,No GBP access in this session,Confirmed services only
+"Photos (truck, real collections)",unverified,No GBP access in this session,Owner to supply
+Reviews count / rating,unverified,No GBP access in this session,Not known; do not state on site until verifiable
+"Posts (festive campaign, seasonal)",unverified,No GBP access in this session,Owner can post monthly

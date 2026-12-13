@@ -1,0 +1,14 @@
+check,result,evidence
+Draft diff touches only intended files,pass,"get_diff: robots.txt, TownService.tsx, faqs.ts, landings.ts, seo.ts, site.ts, areas.$slug.tsx, new test file"
+No 'cash is illegal' wording (owner rule),pass,cash FAQ reverted; not in diff
+Landline 01483 363013 absent,pass,crawl
+vitest (after revert),pass,636/636 in 5 files (reported by Lovable)
+tsgo type check,pass (before revert),0 errors; not rerun after the revert
+vite build,pass (before revert),exit 0; not rerun after the revert
+Draft preview visual check,not done,preview needs a Lovable login (401)
+Production unchanged,pass,nothing published
+Monitor technical run,pass,"297 URLs, 0 non-200, 1 critical alert (apex)"
+Monitor competitor run,pass,9/9 fetched
+Workflow scheduled execution,not tested,requires default branch
+Alert issue creation,not tested,requires Actions run
+"Design, URLs, festive campaign preserved",pass,no route/style changes in diff

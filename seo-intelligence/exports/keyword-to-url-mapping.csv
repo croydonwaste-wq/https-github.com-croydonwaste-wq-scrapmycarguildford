@@ -1,0 +1,101 @@
+query,intended_url,currently_ranking_url,status
+scrap my car guildford,/,/,aligned
+scrap car guildford,/,/,aligned
+scrap my car farnham,/areas/farnham,/,misaligned
+scrap my car camberley,/areas/camberley,/,misaligned
+scrap my car egham,/areas/egham,/areas/egham,aligned
+scrap my car woking,/areas/woking,/areas/woking,aligned
+scrap my car walton on thames,/areas/walton-on-thames,/areas/walton-on-thames,aligned
+scrap my car epsom,/areas/epsom,/areas/epsom,aligned
+scrap my car leatherhead,/areas/leatherhead,/,misaligned
+scrap my car staines,/areas/staines,/areas/staines,aligned
+scrap my car farnborough,/areas/farnborough,/areas/farnham,misaligned
+scrap car ashford,/areas/ashford,/areas/ashford,aligned
+scrap my car weybridge,/areas/weybridge,/vehicle-recovery/weybridge,misaligned
+scrap my car aldershot,/areas/aldershot,/areas/aldershot,aligned
+scrap my car addlestone,/areas/addlestone,/,misaligned
+scrap my car haslemere,/areas/haslemere,,not in top pairs
+scrap my car brentwood,,/areas/brentford,no target (out of area or unconfirmed)
+sell my damaged car in guildford,/sell-damaged-car,/,misaligned
+scrap my car surrey,/,/,aligned
+scrap my car tadworth,/areas/tadworth,/areas/tadworth,aligned
+scrap car leatherhead,/areas/leatherhead,/areas/leatherhead,aligned
+scrap car epsom,/areas/epsom,/areas/epsom,aligned
+jumpstart car egham,/jump-start/egham,/jump-start/egham,aligned
+scrap car collection guildford,/,/,aligned
+scrap my car esher,/areas/esher,,not in top pairs
+scrap car woking,/areas/woking,/areas/woking,aligned
+scrap my car folkestone,,/areas/addlestone,no target (out of area or unconfirmed)
+jumpstart car guildford,/jump-start/guildford,/jump-start/guildford,aligned
+car recovery shepperton,/vehicle-recovery/shepperton,/vehicle-recovery/shepperton,aligned
+scrap my car bagshot,/areas/bagshot,,not in top pairs
+scrap my car cranleigh,/areas/cranleigh,,not in top pairs
+scrap my car ashford,/areas/ashford,/areas/ashford,aligned
+car recovery addlestone,/vehicle-recovery/addlestone,/vehicle-recovery/addlestone,aligned
+scrap car richmond,/areas/richmond,/areas/richmond,aligned
+jumpstart car camberley,/jump-start/camberley,/jump-start/camberley,aligned
+car recovery chertsey,/vehicle-recovery/chertsey,/vehicle-recovery/chertsey,aligned
+scrap car addlestone,/areas/addlestone,/areas/addlestone,aligned
+scrap my car chertsey,/areas/chertsey,/,misaligned
+scrap cars guildford,/,,not in top pairs
+roadside breakdown assistance chertsey,/vehicle-recovery/chertsey,/vehicle-recovery/chertsey,aligned
+scrap my car teddington,/areas/teddington,,not in top pairs
+car breakers guildford,,/,no target (out of area or unconfirmed)
+scrap honda,/scrap-car/honda,/scrap-car/honda,aligned
+scrap car farnham,/areas/farnham,/vehicle-recovery/farnham,misaligned
+scrap car farnborough,/areas/farnborough,/areas/farnborough,aligned
+scrap car cobham,/areas/cobham,,not in top pairs
+scrap car camberley,/areas/camberley,,not in top pairs
+car scrap chessington,/areas/chessington,,not in top pairs
+scrap my car surbiton,/areas/surbiton,,not in top pairs
+mobile recovery mechanic near me chertsey,/vehicle-recovery/chertsey,/vehicle-recovery/chertsey,aligned
+scrap my car hounslow,/areas/hounslow,,not in top pairs
+scrap car hounslow,/areas/hounslow,,not in top pairs
+scrap my toyota,/scrap-car/toyota,/scrap-car/toyota,aligned
+scrap my car kingston,/areas/kingston,,not in top pairs
+scrap car chertsey,/areas/chertsey,,not in top pairs
+scrap my car fleet,/areas/fleet,,not in top pairs
+scrap car staines,/areas/staines,,not in top pairs
+scrap car esher,/areas/esher,,not in top pairs
+scrap my car walton-on-thames,/areas/walton-on-thames,,not in top pairs
+scrap my car fleetwood,,/areas/fleet,no target (out of area or unconfirmed)
+scrap my car normandy,,/,no target (out of area or unconfirmed)
+salvage my car in guildford,/sell-damaged-car,/,misaligned
+car recovery guildford,/vehicle-recovery/guildford,/vehicle-recovery/guildford,aligned
+sell car for spares and repairs in guildford,/sell-non-runner-car,,not in top pairs
+scrap car ashtead,/areas/ashtead,,not in top pairs
+scrap my car ashtead,/areas/ashtead,,not in top pairs
+scrap car surbiton,/areas/surbiton,,not in top pairs
+scrap my car near fleet,/areas/fleet,,not in top pairs
+scrap my car sunbury,/areas/sunbury,,not in top pairs
+camberley scrap cars,/areas/camberley,,not in top pairs
+scrap car brentford,/areas/brentford,/areas/brentford,aligned
+on road car breakdown service chertsey,/vehicle-recovery/chertsey,/vehicle-recovery/chertsey,aligned
+scrap car walton-on-thames,/areas/walton-on-thames,,not in top pairs
+car scrap woking,/areas/woking,/areas/woking,aligned
+scrap my van farnham,/scrap-van-collection,,not in top pairs
+scrap car aldershot,/areas/aldershot,/areas/aldershot,aligned
+scrap my car new malden,/areas/new-malden,,not in top pairs
+sell my broken car in guildford,/sell-damaged-car,,not in top pairs
+scrap car kingston upon thames,/areas/kingston,,not in top pairs
+scrap my car richmond,/areas/richmond,,not in top pairs
+scrap car new malden,/areas/new-malden,,not in top pairs
+scrap my car feltham,/areas/feltham,,not in top pairs
+scrap my citroen,/scrap-car/citroen,,not in top pairs
+scrap car weybridge,/areas/weybridge,,not in top pairs
+scrap car walton,,,no target (out of area or unconfirmed)
+scrap my car banstead,,,no target (out of area or unconfirmed)
+scrap my car brentford,/areas/brentford,,not in top pairs
+scrap my car ewell,,,no target (out of area or unconfirmed)
+breakdown recovery guildford,/vehicle-recovery/guildford,,not in top pairs
+scrap my car towcester,,,no target (out of area or unconfirmed)
+scrap my nissan,/scrap-car/nissan,,not in top pairs
+scrap my car oxted,,,no target (out of area or unconfirmed)
+scrap my car godalming,/areas/godalming,,not in top pairs
+scrap my van aldershot,/scrap-van-collection,,not in top pairs
+walton scrap yard,,,no target (out of area or unconfirmed)
+universal car services aldershot,,,no target (out of area or unconfirmed)
+scrap my van worcester,/scrap-van-collection,,not in top pairs
+scrap my car frimley,,,no target (out of area or unconfirmed)
+accident repair haslemere,,,no target (out of area or unconfirmed)
+scrap car crook,,,no target (out of area or unconfirmed)

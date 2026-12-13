@@ -1,0 +1,8 @@
+opportunity,priority,status,note
+"Install GA4 with call-click, WhatsApp-click and form-submit events",high,owner: measurement ID,"Without it, leads cannot be attributed to pages or queries."
+Phone CTA visible in search snippets,high,in draft,234 descriptions truncated before the phone number.
+Tap-to-call on every page,done,verified,6–7 tel links per page; monitor alerts if any page loses its tel link.
+WhatsApp widget (Elfsight),done,verified present,Adds 4 third-party hosts; acceptable lab LCP.
+Quote form asks for registration,done,existing,Keep.
+Genuine review snippet near CTAs,medium,owner,Only after real reviews exist.
+Festive campaign banner,live,25 Nov–14 Jan,Preserved; festive analytics disabled.

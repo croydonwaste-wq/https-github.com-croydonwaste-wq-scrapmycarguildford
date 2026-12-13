@@ -1,0 +1,19 @@
+check,result,detail,severity,action
+Apex domain redirect,fail,https://scrapmycarguildford.co.uk serves GoDaddy parking (JS → /lander); http apex 403,critical,owner: 301 forward to https://www
+HTTP→HTTPS,pass,http://www → https 301,,
+Sitemap URLs return 200,pass,297/297,,
+Self-canonical,pass,297/297,,
+noindex,pass,none,,
+Duplicate titles / descriptions / H1,pass,0 / 0 / 0,,
+One H1 per page,pass,297/297,,
+JSON-LD parses,pass,all blocks,,
+Broken internal links / orphans,pass,0 / 0,,
+Meta description length,fix in draft,234 over 160 chars → phone CTA truncated,medium,seoDesc() moves CTA forward; vitest asserts all 297
+Title length,info,44 over 60 chars (owner-approved format),low,no change; format is an owner decision
+Trailing slash,info,/path/ → 307 (temporary),low,platform behaviour; canonicals are correct
+Unknown URL,pass,404,,
+robots.txt,improved in draft,added Disallow /_serverFn/ and /api/,low,
+Sitemap lastmod,info,absent (deliberately not faked),low,
+og:image,pass,present on all pages,,
+Images without alt,pass,0,,
+Analytics/conversion tracking,fail,no GA4/GTM,high,owner: GA4 measurement ID
