@@ -1,11 +1,5 @@
 {
- "date": "2026-12-21",
- "mode": "competitors",
- "alerts": [
-  {
-   "severity": "info",
-   "check": "competitor-change",
-   "detail": "1 competitor pages changed: Scrap Local"
-  }
- ]
+ "date": "2026-12-22",
+ "mode": "technical",
+ "alerts": []
 }
