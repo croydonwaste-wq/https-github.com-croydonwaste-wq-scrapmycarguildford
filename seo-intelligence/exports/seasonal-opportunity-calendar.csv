@@ -1,0 +1,8 @@
+window,theme,pages,evidence_status,note
+25 Nov – 14 Jan,Festive campaign (existing),all,live,Preserve; config src/config/festiveCampaign.ts
+Dec – Feb,Cold-weather flat batteries,/jump-start/{town},hypothesis,Jump-start queries are already the closest to page one; promote in GBP posts.
+Oct – Feb,Flooding / water-damaged cars,/problem-vehicles/flood-damaged,hypothesis,Link from area pages near the Thames/Wey only if relevant.
+March and September,"New registration plates (27-plate Mar 2027, 77-plate Sep 2027)","/scrap-car-collection, /sell-damaged-car",hypothesis,People replace cars; old cars come up for scrap.
+Mar – Apr,Start of motorbike season,/scrap-motorbike,hypothesis,
+Sep – Nov,End of caravan/motorhome season,"/scrap-caravan, /scrap-motorhome",hypothesis,
+Ongoing,London ULEZ non-compliant cars,13 ULEZ area pages,in draft,No grant available since 8 Sep 2024.

@@ -1,0 +1,8 @@
+opportunity,type,cost,who,note
+Google Business Profile,citation,free,owner,Highest value; website link must use www.
+Bing Places for Business,citation,free,owner,
+Apple Business Connect,citation,free,owner,
+Yell.com free listing,citation,free tier,owner,Do not buy upgrades without approval.
+Checkatrade / FreeIndex / Thomson Local,directory,may be paid,owner approval,Only if the owner chooses; no paid link schemes.
+"Local partners (garages, MOT centres) that genuinely refer non-runners",relationship,free,owner,Real relationships only; no link exchanges.
+Spam referrer motherswomanmuch.de → /guides/scrap-car-prices,risk,—,none,Google ignores most spam links; no disavow needed unless a manual action appears.

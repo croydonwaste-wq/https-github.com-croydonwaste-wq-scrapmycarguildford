@@ -1,0 +1,4 @@
+channel,tracking_status,note,next_step
+Phone calls (07340 749962),not tracked,No call tracking; GA4 tel-click events would give a proxy.,owner to log source on calls if wanted
+Quote/contact form (Resend email),not analysed,Emails go to the owner's inbox; customer data was deliberately not read here.,owner can tally by service/town monthly
+WhatsApp (Elfsight),not tracked,No click events.,GA4 event

@@ -1,0 +1,6 @@
+from,to,anchor,status,reason
+"/scrap-caravan/{town}, /scrap-motorbike/{town}, /vehicle-recovery/{town}",/areas/{town},area anchor (e.g. 'scrap my car in Woking'),in draft,GSC shows 'scrap my car {town}' ranking on these pages instead of the area page.
+/areas,/,'scrap my car Guildford' contextual link,recommendation,/areas ranks 34 vs homepage 59.7 for 'scrap my car guildford'; make the homepage the clear target.
+/jump-start,"/jump-start/egham, /guildford, /camberley",town names,recommendation,Near page one; extra internal prominence.
+/areas/{ulez town},/guides/certificate-of-destruction,Certificate of Destruction,recommendation,Supports the new ULEZ FAQ.
+/problem-vehicles/non-runner,/sell-non-runner-car,sell a non-runner,check,Confirm both directions link.

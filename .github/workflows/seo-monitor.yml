@@ -1,0 +1,83 @@
+# Scrap My Car Guildford — SEO and website-health monitor.
+# Scheduled workflows only run from the repository's DEFAULT branch, so this
+# does nothing on a schedule until it is merged into main.
+# Pause: set "enabled": false in monitoring/config.json, or disable the workflow
+# in GitHub (Actions → SEO monitor → ··· → Disable workflow).
+name: SEO monitor
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # daily technical check, 06:17 UTC
+    - cron: "43 7 * * 1"   # weekly competitor snapshot, Mondays 07:43 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "technical or competitors"
+        required: true
+        default: technical
+
+permissions:
+  contents: write   # commit the history snapshot
+  issues: write     # open or update one alert issue
+
+concurrency:
+  group: seo-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Choose mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ github.event.inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "43 7 * * 1" ]; then
+            echo "mode=competitors" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=technical" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run monitor
+        run: python3 -I monitoring/scripts/seo_monitor.py "${{ steps.mode.outputs.mode }}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit history snapshot
+        run: |
+          git config user.name "seo-monitor[bot]"
+          git config user.email "seo-monitor@users.noreply.github.com"
+          git add monitoring/history
+          git diff --cached --quiet || git commit -m "SEO monitor: ${{ steps.mode.outputs.mode }} snapshot $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break || sleep $((i*10)); done
+
+      - name: Open or update the alert issue (critical and warning only)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -I - <<'EOF'
+          import json, os, subprocess
+          d = json.load(open("monitoring/history/latest-alerts.json"))
+          alerts = [a for a in d.get("alerts", []) if a["severity"] in ("critical", "warning")]
+          info = [a for a in d.get("alerts", []) if a["severity"] == "info"]
+          repo = os.environ["GITHUB_REPOSITORY"]
+          title = "SEO monitor: website alerts"
+          def gh(*args):
+              return subprocess.run(["gh", "api", *args], capture_output=True, text=True, check=True).stdout
+          issues = json.loads(gh(f"repos/{repo}/issues?state=open&per_page=100&labels=seo-monitor"))
+          existing = next((i for i in issues if i["title"] == title), None)
+          if not alerts and not info:
+              print("No alerts.")
+              raise SystemExit
+          body = [f"Run {d['date']} ({d.get('mode')}). Details: monitoring/history/{d.get('mode')}-{d['date']}.md", ""]
+          body += [f"- **{a['severity']}** `{a['check']}`: {a['detail']}" for a in alerts + info]
+          text = "\n".join(body)
+          if existing:
+              gh("-X", "POST", f"repos/{repo}/issues/{existing['number']}/comments", "-f", f"body={text}")
+          elif alerts:
+              gh("-X", "POST", f"repos/{repo}/issues", "-f", f"title={title}", "-f", f"body={text}", "-f", "labels[]=seo-monitor")
+          else:
+              print("Info-only changes recorded in history; no issue opened.")
+          EOF

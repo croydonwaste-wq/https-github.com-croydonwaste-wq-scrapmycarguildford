@@ -1,0 +1,9 @@
+job,schedule,status,blocker,credentials,storage
+"Technical website check (297 URLs, apex, robots, llms, sitemap, tel links)",GitHub Actions daily 06:17 UTC,implemented; tested by manual run 2026-12-11,scheduled runs start only once merged to the default branch,GITHUB_TOKEN only,monitoring/history/
+Competitor page snapshot + diff (9 URLs),GitHub Actions weekly Mon 07:43 UTC,implemented; tested by manual run 2026-12-11,as above,none,monitoring/history/
+Alert issue (critical/warning),same workflow,implemented; not yet run in Actions,needs default branch,GITHUB_TOKEN,one labelled issue
+GSC data pull,none,NOT automated,needs a service-account key stored as a repo secret (owner decision),—,manual snapshot in data/
+Semrush data pull,none,NOT automated,API costs money; not added without approval,—,manual snapshot
+Field CWV (CrUX),none,NOT available,origin has no CrUX data yet,—,
+AI assistant visibility,none,NOT automated,no reliable API,—,
+GBP monitoring,none,NOT automated,no GBP access,—,

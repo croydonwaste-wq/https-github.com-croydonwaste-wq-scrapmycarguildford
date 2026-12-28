@@ -1,0 +1,97 @@
+[
+ {
+  "url": "https://www.scrapmycarguildford.co.uk/",
+  "lcp": 2028,
+  "cls": 0.03,
+  "fcp": 2028,
+  "bytes": 222672,
+  "js": 4,
+  "overflow": false,
+  "telLinks": 7,
+  "waEls": 2,
+  "third": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "elfsightcdn.com",
+   "core.service.elfsight.com",
+   "universe-static.elfsightcdn.com",
+   "static.elfsight.com"
+  ]
+ },
+ {
+  "url": "https://www.scrapmycarguildford.co.uk/areas/woking",
+  "lcp": 1076,
+  "cls": 0.033,
+  "fcp": 1076,
+  "bytes": 223687,
+  "js": 4,
+  "overflow": false,
+  "telLinks": 7,
+  "waEls": 2,
+  "third": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "elfsightcdn.com",
+   "core.service.elfsight.com",
+   "universe-static.elfsightcdn.com",
+   "static.elfsight.com"
+  ]
+ },
+ {
+  "url": "https://www.scrapmycarguildford.co.uk/scrap-car-collection",
+  "lcp": 1148,
+  "cls": 0.044,
+  "fcp": 1148,
+  "bytes": 222062,
+  "js": 4,
+  "overflow": false,
+  "telLinks": 7,
+  "waEls": 2,
+  "third": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "elfsightcdn.com",
+   "core.service.elfsight.com",
+   "universe-static.elfsightcdn.com",
+   "static.elfsight.com"
+  ]
+ },
+ {
+  "url": "https://www.scrapmycarguildford.co.uk/vehicle-recovery/guildford",
+  "lcp": 1004,
+  "cls": 0.018,
+  "fcp": 1004,
+  "bytes": 220523,
+  "js": 4,
+  "overflow": false,
+  "telLinks": 7,
+  "waEls": 2,
+  "third": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "elfsightcdn.com",
+   "core.service.elfsight.com",
+   "universe-static.elfsightcdn.com",
+   "static.elfsight.com"
+  ]
+ },
+ {
+  "url": "https://www.scrapmycarguildford.co.uk/guides/scrap-car-prices",
+  "lcp": 1144,
+  "cls": 0.033,
+  "fcp": 1144,
+  "bytes": 222252,
+  "js": 4,
+  "overflow": false,
+  "telLinks": 7,
+  "waEls": 2,
+  "third": [
+   "fonts.googleapis.com",
+   "fonts.gstatic.com",
+   "elfsightcdn.com",
+   "core.service.elfsight.com",
+   "universe-static.elfsightcdn.com",
+   "static.elfsight.com"
+  ]
+ }
+]

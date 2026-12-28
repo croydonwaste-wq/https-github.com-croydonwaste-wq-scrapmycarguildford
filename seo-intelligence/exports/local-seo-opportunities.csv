@@ -1,0 +1,9 @@
+opportunity,priority,owner,rationale
+Fix apex domain (parking page),critical,owner (GoDaddy/Lovable domain settings),Brand searches typing the bare domain see a parking page.
+Link and verify Google Business Profile,high,owner,"GBP drives 'near me' (6,600/mo) and map pack; not accessible to us."
+Request genuine Google reviews after each job,high,owner,Reviews must be real; no review schema until verifiable.
+"Consistent NAP: name, 07340 749962, service-area business",high,owner + site,Site is consistent; external listings unverified.
+Bing Places / Apple Business Connect,medium,owner,Free; mirrors GBP.
+"Area page depth for top-demand towns (Guildford, Woking, Farnborough, Leatherhead, Camberley, Farnham)",medium,site,Local landmarks/roads already present; add genuine job photos if owner supplies.
+Internal links from service×town pages to the area page for scrap-car queries,medium,site (in draft),Draft uses area anchor text.
+Waste carrier / licence number on site,medium,owner to supply,Trust signal; must be real.

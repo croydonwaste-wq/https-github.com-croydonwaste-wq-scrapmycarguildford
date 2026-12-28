@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "site": {
+    "business": "Scrap My Car Guildford",
+    "canonical_origin": "https://www.scrapmycarguildford.co.uk",
+    "apex_origin": "https://scrapmycarguildford.co.uk",
+    "phone_digits": "07340749962",
+    "sitemap": "https://www.scrapmycarguildford.co.uk/sitemap.xml",
+    "robots": "https://www.scrapmycarguildford.co.uk/robots.txt",
+    "llms": "https://www.scrapmycarguildford.co.uk/llms.txt",
+    "critical_paths": ["/", "/scrap-car-collection", "/areas/guildford", "/contact", "/vehicle-recovery", "/jump-start", "/guides/scrap-car-prices"]
+  },
+  "thresholds": {
+    "max_non_200_before_alert": 0,
+    "sitemap_url_count_change_pct": 10,
+    "max_title_length_warn": 65,
+    "request_timeout_s": 30,
+    "retries": 3
+  },
+  "competitors": [
+    {"name": "Car.co.uk (broker)", "url": "https://www.car.co.uk/scrap-my-car/locations/south-east/surrey/guildford"},
+    {"name": "Car.co.uk (broker) Surrey", "url": "https://www.car.co.uk/scrap-my-car/locations/south-east/surrey"},
+    {"name": "Car.co.uk (broker) Woking", "url": "https://www.car.co.uk/scrap-my-car/locations/south-east/surrey/woking"},
+    {"name": "Scrap Car Comparison (broker)", "url": "https://www.scrapcarcomparison.co.uk/scrap/locations/surrey/guildford"},
+    {"name": "Scrap Car Comparison (broker) Surrey", "url": "https://www.scrapcarcomparison.co.uk/scrap/locations/surrey"},
+    {"name": "Scrap Car Comparison (broker) Woking", "url": "https://www.scrapcarcomparison.co.uk/scrap/locations/surrey/woking/"},
+    {"name": "Scrap Local", "url": "https://scraplocal.co.uk/sell/scrap-car/collection-areas/guildford"},
+    {"name": "Scrap Car Network (charity broker)", "url": "https://www.scrapcarnetwork.org/scrap-car-areas/guildford"},
+    {"name": "WhoCanFixMyCar (recovery marketplace)", "url": "https://www.whocanfixmycar.com/services/breakdown-and-recovery/guildford"}
+  ]
+}

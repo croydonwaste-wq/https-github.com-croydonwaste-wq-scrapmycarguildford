@@ -1,0 +1,12 @@
+item,who,status,reference
+Publish Lovable draft (8 changes),owner,awaiting approval,draft drft_01m9jdw0qgea5sy0wqrcxsyvsb
+Request indexing for priority URLs,owner,after publish,priority-indexing-urls.txt
+Merge monitoring workflow to default branch,owner,awaiting approval,branch claude/festive-ride-8kbybt
+Fix apex domain,owner,blocked on owner,GoDaddy forwarding or Lovable custom domain
+GA4,owner + Lovable,blocked on measurement ID,
+GBP link and audit,owner,blocked on access,
+Homepage targeting for 'scrap my car guildford',site,recommended,
+Woking/Farnborough/Leatherhead area page depth,site,recommended,needs real local facts/photos
+Salvage/breakers/EV wording,site,awaiting owner confirmation,
+New towns,site,awaiting owner confirmation,no pages until confirmed
+Month-on-month GSC comparison,analyst,from Jan 2027,manual unless GSC credentials are stored
